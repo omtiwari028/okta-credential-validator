@@ -1,0 +1,18 @@
+[
+  {
+    "first_name": "OM",
+    "last_name": "TIWARI",
+    "email": "test.user@example.com",
+    "password": "mBmK7JQ51",
+    "employee_id": "EMP1001",
+    "url": "https://fake-breach-source.example.com"
+  },
+  {
+    "first_name": "Fake",
+    "last_name": "Leak",
+    "email": "test.user@example.com",
+    "password": "totallyWrongPassword123",
+    "employee_id": "EMP1002",
+    "url": "https://fake-breach-source.example.com"
+  }
+]

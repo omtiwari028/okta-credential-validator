@@ -1,0 +1,3 @@
+okta:
+  domain: "your-domain.okta.com"
+  api_token: "YOUR_API_TOKEN_HERE"
